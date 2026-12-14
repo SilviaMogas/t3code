@@ -1,3 +1,5 @@
+> **SM Studio is an unofficial fork** based on the [T3 Code](https://github.com/pingdotgg/t3code) source code (MIT). It is not affiliated with, endorsed by, or maintained by T3 Tools, Inc. The web client uses the Silvia Mogas visual identity: warm neutrals, a single slate-blue accent, and editorial typography.
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
